@@ -1,32 +1,158 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Privacy Policy - [App Name]</title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="description" content="School Bridge privacy policy for students and families. Learn what stays on the device, how Fincho works and how to manage or delete data. Datenschutzerklärung auf Deutsch.">
+  <title>School Bridge Privacy Policy | Zerø Azimuth Group</title>
+  <link rel="icon" href="assets/school-bridge.png">
   <style>
-    body { font-family: Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-    h1, h2 { color: #111; }
+    :root { --ink:#231d39; --purple:#2b126c; --muted:#595369; --rule:#ded8e5; }
+    * { box-sizing:border-box; }
+    html { scroll-padding-top:1.25rem; }
+    body { margin:0; color:var(--ink); background:#fcfaf7; font:1.06rem/1.64 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif; }
+    main,header,footer { margin-inline:auto; width:min(90%,48rem); }
+    header,footer,.languages { display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:.75rem; }
+    header,footer { padding:1.15rem 0; font-size:.94rem; }
+    header { border-bottom:1px solid var(--rule); }
+    .brand { display:flex; align-items:center; gap:.75rem; color:var(--purple); font-weight:700; font-size:1.15rem; }
+    .brand img { border-radius:12px; }
+    a { color:#3e2284; text-underline-offset:.2em; overflow-wrap:anywhere; }
+    a:hover { color:#92360a; }
+    :focus-visible { outline:3px solid #aa3b0a; outline-offset:4px; }
+    article { padding:clamp(2rem,5vw,3.8rem) 0; }
+    article + article,footer { border-top:1px solid var(--rule); }
+    h1,h2,h3 { color:var(--purple); text-wrap:balance; overflow-wrap:anywhere; }
+    h1,h2 { margin:0; font:700 clamp(2.15rem,6.5vw,3.6rem)/1.07 Georgia,serif; letter-spacing:-.04em; }
+    h2:lang(de) { hyphens:auto; }
+    h3 { font-size:1.34rem; line-height:1.23; margin:2rem 0 .65rem; }
+    p { margin:.6rem 0; }
+    .meta,footer { color:var(--muted); font-size:.94rem; }
+    .summary { border-left:4px solid #f45315; background:#f0ebfb; border-radius:0 12px 12px 0; padding:1rem 1.3rem; margin:1.55rem 0; }
+    .summary p:first-child { margin-top:0; }
+    .summary p:last-child { margin-bottom:0; }
+    ul { padding-left:1.35rem; margin:.6rem 0; }
+    li { margin:.5rem 0; }
+    li::marker { color:var(--purple); }
+    .quick { display:flex; flex-wrap:wrap; gap:.3rem 1.4rem; margin:.6rem 0 1.2rem; font-size:.96rem; font-weight:600; }
+    .quick a { padding-block:.3rem; }
+    article:lang(de) { hyphens:auto; }
+    a[hreflang],a[href^="mailto:"] { hyphens:none; }
+    .contact { border-top:1px solid var(--rule); padding-top:1.4rem; margin-top:2rem; }
+    .contact h3 { margin-top:0; }
+    .languages a { padding-block:.45rem; }
+    @media (max-width:480px) { body { font-size:1rem; } .summary { padding:1rem; } h2:lang(de) { font-size:1.86rem; } }
+    @media print { header,footer,.languages { display:none; } body { background:white; font-size:11pt; } article { padding:0; } article+article { break-before:page; } h3 { break-after:avoid; } }
   </style>
 </head>
 <body>
-  <h1>Privacy Policy for [App Name]</h1>
-  <p><strong>Effective Date:</strong> December 24, 2026</p>
-  <p><strong>Developer:</strong> [Your Developer Name]</p>
+  <header>
+    <div class="brand"><img src="assets/school-bridge.png" width="50" height="50" alt="">School Bridge</div>
+    <nav class="languages" aria-label="Language / Sprache">
+      <a href="#en" lang="en" hreflang="en">English</a>
+      <a href="#de" lang="de" hreflang="de">Deutsch</a>
+    </nav>
+  </header>
+  <main>
+    <article id="en" lang="en" aria-labelledby="en-title">
+      <h1 id="en-title">School Bridge privacy policy</h1>
+      <p class="meta">Android · Updated <time datetime="2026-12-28">December 28, 2026</time></p>
+      <p><strong>Zerø Azimuth Group</strong> develops School Bridge. For privacy questions, email <a href="mailto:justonegronsanchez@gmail.com">justonegronsanchez@gmail.com</a>.</p>
 
-  <h2>1. Data Collection and Usage</h2>
-  <p>School Bridge is an educational app designed to support English learning. We do not collect, store, transmit, or share any personal information from users on external servers.</p>
+      <div class="summary">
+        <p><strong>For students</strong></p>
+        <p>You can practice lessons, play review games and use built-in hints without a chat account or an internet connection.</p>
+        <p>Fincho’s optional live chat uses AI. When you tap Send, your question goes online. Ask a parent or guardian before using it. Leave out names, school names, addresses, contact details, passwords and other private information. If a reply worries you, stop and tell a trusted adult.</p>
+      </div>
 
-  <h2>2. Local Storage</h2>
-  <p>Any learning progress, settings, or preferences are stored locally on the user's device and are not accessible to the developer or third parties.</p>
+      <nav class="quick" aria-label="Privacy topics"><a href="#fincho">Live tutoring</a><a href="#delete">Delete data</a><a href="#contact">Contact us</a></nav>
+      <h3>What does the app save on the device?</h3>
+      <p>The app saves your grade level, language, lessons, answers, scores, streaks, assignments and settings on the device so you can continue practicing. An adult with the Parent Mode PIN can review progress and scores. Parent Mode does not show chat conversations.</p>
+      <p>Android may back up or transfer progress and preferences, depending on device settings. The app excludes its protected PIN and Fincho setup files from those backups. Read-aloud uses the device’s text-to-speech service. The selected voice may process lesson text online.</p>
 
-  <h2>3. Third-Party Services</h2>
-  <p>This app does not use third-party advertising networks, analytics trackers, or external data-sharing SDKs.</p>
+      <h3 id="fincho">What goes online with Fincho?</h3>
+      <p>An adult can pair the device in Parent Mode. The app uses HTTPS to send a pairing code, a random installation ID and the device platform to the tutoring service hosted on Google Cloud Run. It uses access tokens and session IDs to check access and limit misuse. Testing the connection uses a sample question.</p>
+      <p>When you send a message, the service receives the text, grade level, language and, where relevant, lesson or activity identifiers, lesson topic, attempt count, whether you answered correctly and whether Fincho may show the solution.</p>
+      <p>OpenAI processes the message and relevant learning context to generate a hint or explanation. It checks questions and replies for safety. It also receives a coded safety identifier derived from the installation ID. The app does not attach a name, the Parent Mode PIN or the full progress record to chat messages. Anything you type in the message travels with it.</p>
 
-  <h2>4. Data Retention and Deletion</h2>
-  <p>Because all data remains locally on the device, users can delete all app data at any time by clearing the app's storage in Android settings or uninstalling the app.</p>
+      <h3>How long is information kept?</h3>
+      <ul>
+        <li><strong>Practice records</strong> remain on the device until cleared, replaced or removed. Backups have separate controls.</li>
+        <li><strong>Chat messages</strong> appear in the current chat. The app does not save a permanent chat history. Our tutoring service omits questions and replies from its logs. We use <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAI’s Zero Data Retention controls</a> for eligible Fincho requests and turn off response storage. Under these controls, OpenAI excludes eligible chat content from routine abuse monitoring logs, subject to its published limits and safety exceptions. They do not erase technical logs or backups.</li>
+        <li><strong>Technical records</strong> help prevent abuse and diagnose failures. The service uses IP addresses to limit pairing attempts and keeps temporary access and blocking records. Hosting logs can include IP addresses, request times, routes, status codes, response times and errors. Google Cloud keeps ordinary project logs for <a href="https://docs.cloud.google.com/logging/quotas">30 days by default</a>. Actual retention depends on the log configuration.</li>
+      </ul>
 
-  <h2>5. Contact</h2>
-  <p>If you have any questions regarding this privacy policy, please contact: <a href="mailto:justonegronsanchez@gmail.com">
+      <h3>Other services and security</h3>
+      <p>The Android app includes Google Firebase App Check with reCAPTCHA. When active, these services can process IP addresses, security tokens, app and device identifiers, integrity signals, interactions and information about some installed apps to detect abuse. This can happen even without using Fincho. See <a href="https://firebase.google.com/support/privacy">Firebase privacy and retention</a> and <a href="https://docs.cloud.google.com/recaptcha/docs/disclosure-requirements-android">Google’s reCAPTCHA disclosures</a>.</p>
+      <p>School Bridge does not display ads or sell learner data. Service providers may process information outside your country. GitHub Pages hosts this notice and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">logs visitors’ IP addresses for security</a>.</p>
+
+      <h3 id="delete">How can I stop chat or delete data?</h3>
+      <ul>
+        <li>To stop live chat, open <strong>Parent Mode → Fincho Setup → Disconnect &amp; Revoke</strong> while online. This clears local access credentials and requests revocation from the service. Lessons remain available.</li>
+        <li>To remove local app data, go to <strong>Android Settings → Apps → School Bridge → Storage → Clear storage</strong> or uninstall the app. This also removes local progress. Menu names vary by device.</li>
+        <li>Manage backups separately in Android or your Google account. Clearing the app does not remove existing service logs or emails.</li>
+      </ul>
+
+      <div class="contact">
+        <h3 id="contact">Questions, rights and requests</h3>
+        <p>Students, parents and guardians can contact Zerø Azimuth Group at <a href="mailto:justonegronsanchez@gmail.com">justonegronsanchez@gmail.com</a> to ask about data, request access, correction or deletion, or raise a safety concern. If a child shared private information, tell us without forwarding the chat. Please leave out PINs, pairing codes and private details about the child.</p>
+        <p>We use your email address and message to handle your request. Gmail processes that correspondence separately from Fincho. We may need to verify your authority before acting. Depending on applicable law, you may also request restriction or portability, object to processing, withdraw consent where it applies, or complain to a data protection authority.</p>
+      </div>
+      <p><a href="#de" lang="de" hreflang="de">Zur deutschen Fassung ↓</a></p>
+    </article>
+    <article id="de" lang="de" aria-labelledby="de-title">
+      <h2 id="de-title">Datenschutz&shy;erklärung für School Bridge</h2>
+      <p class="meta">Android · Stand <time datetime="2026-12-28">28. Dezember 2026</time></p>
+      <p><strong>Zerø Azimuth Group</strong> entwickelt School Bridge. Bei Fragen zum Datenschutz erreichst du uns unter <a href="mailto:justonegronsanchez@gmail.com">justonegronsanchez@gmail.com</a>.</p>
+
+      <div class="summary">
+        <p><strong>Für Schülerinnen und Schüler</strong></p>
+        <p>Du kannst Lektionen bearbeiten, Lernspiele spielen und die eingebauten Tipps nutzen. Dafür brauchst du weder ein Chatkonto noch eine Internetverbindung.</p>
+        <p>Finchos freiwilliger Live-Chat nutzt künstliche Intelligenz. Wenn du auf „Senden“ tippst, wird deine Frage über das Internet übertragen. Frag vorher deine Eltern oder eine erziehungsberechtigte Person. Schreib keine Namen, Schulnamen, Adressen, Kontaktdaten, Passwörter oder andere private Informationen in den Chat. Wenn dir eine Antwort Sorgen macht, beende den Chat und sprich mit einer erwachsenen Vertrauensperson.</p>
+      </div>
+
+      <nav class="quick" aria-label="Datenschutzthemen"><a href="#fincho-de">Live-Chat</a><a href="#loeschen">Daten löschen</a><a href="#kontakt">Kontakt</a></nav>
+      <h3>Was speichert die App auf dem Gerät?</h3>
+      <p>Damit du weiterüben kannst, speichert die App Klassenstufe, Sprache, Lektionen, Antworten, Ergebnisse, Übungsserien, Aufgaben und Einstellungen auf dem Gerät. Erwachsene mit der PIN für den Elternmodus können Lernfortschritte und Ergebnisse einsehen. Im Elternmodus sind keine Chatverläufe sichtbar.</p>
+      <p>Je nach Geräteeinstellungen kann Android Lernfortschritte und Einstellungen sichern oder auf ein anderes Gerät übertragen. Die App schließt die geschützten Dateien für die Eltern-PIN und die Fincho-Einrichtung von diesen Sicherungen aus. Zum Vorlesen nutzt sie die Sprachausgabe des Geräts. Je nach Stimme kann der Dienst den Lektionstext online verarbeiten.</p>
+
+      <h3 id="fincho-de">Was überträgt Fincho?</h3>
+      <p>Eine erwachsene Person kann das Gerät im Elternmodus verbinden. Die App überträgt dazu einen Kopplungscode, eine zufällig erzeugte Installationskennung und die Geräteplattform per HTTPS an den auf Google Cloud Run betriebenen Lernservice. Zugangsschlüssel und Sitzungskennungen dienen der Zugriffsprüfung und dem Schutz vor Missbrauch. Der Verbindungstest verwendet eine Beispielfrage.</p>
+      <p>Wenn du eine Nachricht sendest, erhält der Dienst den Text, deine Klassenstufe und deine Sprache. Je nach Aufgabe erhält er auch die Kennung und das Thema der Lektion oder Übung, die Anzahl der Versuche, die Information, ob deine Antwort richtig war, und die Freigabe für den Lösungsweg.</p>
+      <p>OpenAI nutzt die Nachricht und den passenden Lernkontext für einen Tipp oder eine Erklärung und prüft Fragen und Antworten auf Sicherheitsrisiken. OpenAI erhält außerdem eine aus der Installationskennung abgeleitete Sicherheitskennung. Die App fügt der Nachricht weder einen Namen noch die Eltern-PIN oder den gesamten Lernverlauf hinzu. Was du selbst in den Chat schreibst, wird mitgesendet.</p>
+
+      <h3>Wie lange bleiben Daten gespeichert?</h3>
+      <ul>
+        <li><strong>Lerndaten</strong> bleiben auf dem Gerät, bis sie gelöscht, ersetzt oder entfernt werden. Für Sicherungskopien gelten eigene Einstellungen.</li>
+        <li><strong>Nachrichten</strong> sind im aktuellen Chat sichtbar. Die App speichert keinen dauerhaften Chatverlauf. Unser Lernservice protokolliert weder Fragen noch Antworten. Für unterstützte Fincho-Anfragen nutzen wir <a href="https://developers.openai.com/api/docs/guides/your-data">OpenAIs Zero Data Retention</a> und schalten die Speicherung der Antworten ab. OpenAI schließt damit die erfassten Chatinhalte von der routinemäßigen Protokollierung zur Missbrauchskontrolle aus. Es gelten die veröffentlichten Einschränkungen und Sicherheitsausnahmen des Anbieters. Technische Protokolle und Sicherungskopien bleiben davon unberührt.</li>
+        <li><strong>Technische Daten</strong> helfen uns, Missbrauch zu verhindern und Fehler zu finden. Der Dienst begrenzt Kopplungsversuche anhand der IP-Adresse und verwaltet vorübergehend Zugriffs- und Sperrinformationen. Beim Hosting können IP-Adressen, Zeitpunkte, aufgerufene Pfade, Statuscodes, Antwortzeiten und Fehler protokolliert werden. Google Cloud speichert reguläre Projektprotokolle <a href="https://docs.cloud.google.com/logging/quotas">standardmäßig 30 Tage</a>. Die tatsächliche Dauer hängt von den Einstellungen ab.</li>
+      </ul>
+
+      <h3>Weitere Dienste und Sicherheit</h3>
+      <p>Die Android-App enthält Google Firebase App Check mit reCAPTCHA. Wenn diese Dienste aktiv sind, können sie zum Schutz vor Missbrauch IP-Adressen, Sicherheitstoken, App- und Gerätekennungen, Informationen zur Geräteintegrität, Interaktionen und Angaben zu bestimmten installierten Apps verarbeiten. Das kann auch ohne Fincho geschehen. Weitere Informationen bieten <a href="https://firebase.google.com/support/privacy">Firebase zum Datenschutz und zur Speicherdauer</a> und <a href="https://docs.cloud.google.com/recaptcha/docs/disclosure-requirements-android">Google zu reCAPTCHA</a>.</p>
+      <p>School Bridge zeigt keine Werbung und verkauft keine Lerndaten. Dienstleister können Daten außerhalb deines Landes verarbeiten. GitHub Pages stellt diese Seite bereit und <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">speichert die IP-Adressen der Besucher aus Sicherheitsgründen</a>.</p>
+
+      <h3 id="loeschen">Wie kann ich den Chat abschalten oder Daten löschen?</h3>
+      <ul>
+        <li>Öffne bei bestehender Internetverbindung <strong>Elternmodus → Fincho-Einrichtung → Trennen &amp; widerrufen</strong>. Die App löscht die lokalen Zugangsschlüssel und fordert beim Dienst den Widerruf an. Die Lektionen bleiben verfügbar.</li>
+        <li>Um lokale Daten zu löschen, öffne <strong>Android-Einstellungen → Apps → School Bridge → Speicher → Daten löschen</strong> oder deinstalliere die App. Dabei gehen auch die lokalen Lernfortschritte verloren. Die Menünamen können je nach Gerät abweichen.</li>
+        <li>Sicherungskopien verwaltest du getrennt in Android oder in deinem Google-Konto. Das Löschen der App entfernt keine bestehenden Serverprotokolle oder E-Mails.</li>
+      </ul>
+
+      <div class="contact">
+        <h3 id="kontakt">Fragen, Rechte und Anträge</h3>
+        <p>Schülerinnen und Schüler, Eltern und Erziehungsberechtigte erreichen Zerø Azimuth Group unter <a href="mailto:justonegronsanchez@gmail.com">justonegronsanchez@gmail.com</a>. Dort kannst du Fragen stellen, Auskunft, Berichtigung oder Löschung verlangen und Sicherheitsprobleme melden. Falls ein Kind private Angaben gemacht hat, informiere uns bitte, ohne den Chat weiterzuleiten. Schicke keine PINs, Kopplungscodes oder privaten Angaben über das Kind.</p>
+        <p>Wir verwenden deine E-Mail-Adresse und Nachricht zur Bearbeitung deiner Anfrage. Gmail verarbeitet diesen Schriftverkehr getrennt von Fincho. Unter Umständen müssen wir deine Berechtigung prüfen. Je nach geltendem Recht kannst du auch die Einschränkung der Verarbeitung oder Datenübertragbarkeit verlangen, der Verarbeitung widersprechen, eine erteilte Einwilligung widerrufen oder dich bei einer Datenschutzaufsichtsbehörde beschweren.</p>
+      </div>
+    </article>
+  </main>
+  <footer>
+    <span>Zerø Azimuth Group</span>
+    <nav class="languages" aria-label="Return to language / Zurück zur Sprache">
+      <a href="#en" lang="en" hreflang="en">English ↑</a>
+      <a href="#de" lang="de" hreflang="de">Deutsch ↑</a>
+    </nav>
+  </footer>
 </body>
 </html>
