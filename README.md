@@ -1,0 +1,31 @@
+<img align="right" src="assets/zero-azimuth.png" width="92" alt="">
+
+# Zerø Azimuth Group
+
+**Justo Negron Sanchez, PMP** · Project management portfolio
+
+I lead software projects from the first user conversation through release. I use these case studies to show how I set priorities, handle delivery risks and measure what changed for the people using the product.
+
+## Featured project
+
+<img align="left" src="assets/school-bridge.png" width="92" alt="">
+
+### [School Bridge](projects/school-bridge/README.md)
+
+A student can solve a math problem and still get stuck on the words **“show your work.”** I led a bilingual Android pilot that lets a student switch between English and German without leaving the exercise.
+
+[**Read the case study →**](projects/school-bridge/README.md) &nbsp; · &nbsp; [One-page brief (PDF)](projects/school-bridge/School_Bridge_Project_Case_Study.pdf)
+
+| Delivery question | What happened |
+| --- | --- |
+| Did we meet the deadline? | The first learner received the app on December 25, 2026, the planned date. |
+| What did it cost? | Direct spending was $20 against a $0 plan. I would require a budget decision before the first paid expense next time. |
+| What shipped? | 233 bilingual lessons, 233 review games and 2,204 multiple-choice items across five subjects in grades 5–9. |
+| What did we learn? | The family confirmed live tutoring worked on the phone. We still need to measure whether students can follow new directions independently. |
+
+**The decision that protected the deadline**  
+I limited the pilot to Florida and Android. I also kept lessons, hints and progress on the device so a student could keep practicing even when live tutoring was unavailable.
+
+---
+
+[Portfolio maintenance guide](MAINTAINING.md) · [GitHub profile](https://github.com/justonegronsanchez-png)
