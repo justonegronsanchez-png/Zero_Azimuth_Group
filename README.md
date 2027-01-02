@@ -44,4 +44,10 @@ I limited the pilot to Florida and Android. I also kept lessons, hints and progr
 
 ---
 
+## Planned projects
+
+**Latin Rave Studio** explores how an offline DJ application can help a DJ choose where to mix two tracks. No release has been announced.
+
+---
+
 [Portfolio maintenance guide](MAINTAINING.md) · [GitHub profile](https://github.com/justonegronsanchez-png)
