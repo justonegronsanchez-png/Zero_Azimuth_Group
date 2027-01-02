@@ -6,7 +6,23 @@
 
 I lead software projects from the first user conversation through release. I use these case studies to show how I set priorities, handle delivery risks and measure what changed for the people using the product.
 
-## Featured project
+## Featured projects
+
+[**PMP Companion**](projects/pmp-companion/README.md) · Android exam preparation &nbsp; / &nbsp; [**School Bridge**](projects/school-bridge/README.md) · Bilingual education
+
+<img align="left" src="assets/pmp-companion.jpg" width="92" alt="">
+
+### [PMP Companion](projects/pmp-companion/README.md)
+
+Imagine scoring **100% on a ten-question quiz** and **60% on a full mock exam**. What would an average of 80% tell you about where to focus? I led an Android scoring update that keeps those results separate.
+
+[**Read the case study →**](projects/pmp-companion/README.md) &nbsp; · &nbsp; [One-page brief (PDF)](projects/pmp-companion/PMP_Companion_Project_Case_Study.pdf)
+
+**Under review · January 2, 2027**
+
+All 127 automated tests passed across 18 suites. The update preserves 410 question IDs. The next check is to update the app on a phone with a study session in progress and verify that the learner can pick up where they left off.
+
+---
 
 <img align="left" src="assets/school-bridge.png" width="92" alt="">
 
