@@ -1,6 +1,6 @@
 [Zerø Azimuth Group](../../README.md) / Professional learning
 
-<img align="right" src="../../assets/pmp-companion.jpg" width="116" alt="">
+<img align="right" src="../../assets/pmp-companion.png" width="116" alt="">
 
 # PMP Companion
 

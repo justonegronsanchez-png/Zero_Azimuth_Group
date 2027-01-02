@@ -10,7 +10,7 @@ I lead software projects from the first user conversation through release. I use
 
 [**PMP Companion**](projects/pmp-companion/README.md) · Android exam preparation &nbsp; / &nbsp; [**School Bridge**](projects/school-bridge/README.md) · Bilingual education
 
-<img align="left" src="assets/pmp-companion.jpg" width="92" alt="">
+<img align="left" src="assets/pmp-companion.png" width="92" alt="">
 
 ### [PMP Companion](projects/pmp-companion/README.md)
 
